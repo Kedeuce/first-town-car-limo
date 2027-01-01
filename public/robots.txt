@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://first-town-car-abm-limo-theta.vercel.app/sitemap.xml
